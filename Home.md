@@ -1,3 +1,4 @@
+[text](gitdigital-products.io/aigateway-ollama)
 Welcome to the AIGateway-Ollama wiki!
 # 🏠 Ollama AI Assistant — Overview
 
